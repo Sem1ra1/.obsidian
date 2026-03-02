@@ -1,0 +1,38 @@
+{
+  "todoPageName": "todo\nto\nsomeday",
+  "showChecked": false,
+  "showAllTodos": false,
+  "showOnlyActiveFile": false,
+  "autoRefresh": true,
+  "subGroups": false,
+  "groupBy": "page",
+  "sortDirectionItems": "new->old",
+  "sortDirectionGroups": "new->old",
+  "sortDirectionSubGroups": "new->old",
+  "includeFiles": "",
+  "lookAndFeel": "classic",
+  "_collapsedSections": [
+    "Daily tasks/2023-10-24.md",
+    "Daily tasks/24-10-2023.md",
+    "Daily tasks/25-10-2023.md",
+    "Daily tasks/26-10-2023.md",
+    "Long projects/Math from 0/Math from zero.md",
+    "Long projects/Essential Grammar in Use.md",
+    "Long projects/Learn KANJI.md",
+    "Projects/Learn KANJI.md",
+    "Notes/Inbox.md",
+    "Projects/Essential Grammar in Use.md",
+    "01 - Projects/Learn KANJI.md",
+    "01 - Projects/KANJI Look and Learn Genki.md",
+    "01 - Projects/Essential Grammar in Use.md",
+    "04 - Archives/00 - Daily Notes/2024-07-09.md",
+    "04 - Archives/00 - Daily Notes/2024-07-07.md",
+    "04 - Archives/00 - Daily Notes/2024-07-08.md",
+    "03 - Resources/Inbox fleeting.md",
+    "03 - Resources/Inbox.md"
+  ],
+  "_hiddenTags": [
+    "someday",
+    "to"
+  ]
+}

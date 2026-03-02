@@ -1,0 +1,64 @@
+/* Updated 2023-11-02 */
+
+.dashboard {
+    font-family: inherit;
+    padding-left: 25px !important;
+    padding-right: 25px !important;
+    padding-top: 20px !important;
+}
+
+.dashboard.markdown-preview-section, .dashboard.markdown-source-view {
+    max-width: 100%;
+}
+
+/* Title at top of the document */
+.dashboard .markdown-preview-section .title {
+    top: 60px;
+    position: absolute;
+    font-size: 26pt !important;
+    font-weight: bolder;
+    letter-spacing: 8px;
+}
+
+.dashboard h1 {
+    border-bottom-style: dotted !important;
+    border-width: 1px !important;
+    padding-bottom: 3px !important;
+}
+
+.dashboard h1, .dashboard h2, .dashboard h3, .dashboard h4, .dashboard h5, .dashboard h6 {
+    text-align: center;
+}
+
+/* Get rid of the parent bullet */
+.dashboard div.markdown-preview-section > div > ul > li > div.list-bullet {
+    display: none !important;
+}
+
+
+
+.dashboard.markdown-preview-view   {
+    max-width: 100%;
+    margin: auto;
+}
+
+
+.dashboard ul, .dashboard .mod-header {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.dashboard .internal-link{
+    text-decoration: none;
+    display: inline-block;
+}
+
+.internal-link:hover {
+    text-decoration: none !important;
+    color: purple !important;
+}
+
+.dashboard.markdown-preview-view.is-readable-line-width .markdown-preview-sizer>div {
+    width: 100% !important;
+}
+

@@ -1,0 +1,54 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "Meta/Templater",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "",
+      "template": ""
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": true,
+  "enabled_templates_hotkeys": [
+    "Meta/Templater/Zero link snippets.md",
+    " Meta/Templater/New note.md",
+    "Meta/Templater/Daily log.md",
+    "Meta/Templater/New task.md",
+    "Meta/Templater/Image to cover.md",
+    "Meta/Templater/Delete images.md",
+    "Meta/Templater/Open Project.md",
+    "Meta/Templater/Change checklists.md",
+    "Meta/Templater/Quote.md",
+    "Meta/Templater/Inline code JS.md",
+    "Meta/Templater/Book.md",
+    "Meta/Templater/Anime.md",
+    "Meta/Templater/Movie.md",
+    "Meta/Templater/Manga.md",
+    "Meta/Templater/Series.md",
+    "Meta/Templater/Cartoon.md",
+    "Meta/Templater/Recipe.md"
+  ],
+  "startup_templates": [
+    "Meta/Templater/Change checklists.md"
+  ],
+  "enable_ribbon_icon": false
+}

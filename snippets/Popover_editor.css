@@ -1,0 +1,24 @@
+.popover.hover-popover .markdown-preview-view strong, .popover.hover-popover .markdown-source-view, .popover.hover-popover .markdown-source-view .cm-strong {
+  font-size: 15px;
+  line-height: 1;
+}
+
+
+
+
+.popover.hover-popover .markdown-source-view {
+  font-size: 15px;
+}
+
+.popover.hover-popover .timeline ul:not(ul ul) > li:nth-child(3n+1) > *, .popover.hover-popover .timeline ul:not(ul ul) > li:nth-child(3n+2) > *, .popover.hover-popover .timeline ul:not(ul ul) > li:nth-child(3n+1) .internal-link, .popover.hover-popover .timeline ul:not(ul ul) > li:nth-child(3n+2) .internal-link {
+  font-size: 15px;
+  color: rgb(151, 17, 241);
+  font-weight: 300;
+}
+
+.popover.hover-popover .timeline li {
+  margin-left: 5px !important;
+}
+.popover.hover-popover .markdown-preview-view {
+  padding: 10px;
+}

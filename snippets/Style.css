@@ -1,0 +1,328 @@
+/*#region Basic styles*/
+/* :root {
+  --main-accent-color: rgb(151, 17, 241);
+} */
+body {
+  --file-line-width: 950px;
+  --text-on-accent: white !important;
+}
+/* .markdown-source-view  {
+  max-width: 1145px;
+  margin: auto;
+}
+.markdown-preview-view {
+  max-width: 1100px;
+  margin: auto;
+} */
+
+strong,
+.cm-strong,
+.cm-s-obsidian span.cm-formatting-strong,
+.cm-s-obsidian span.cm-strong {
+  color: white;
+  font-weight: bolder;
+  /* text-decoration: underline; */
+}
+.theme-dark button.button-default {
+  border: 1px solid var(--divider-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.cm-header,
+.tag,
+.cm-hashtag {
+  /* color: var(--main-accent-color) !important; */
+}
+.tag,
+.cm-hashtag {
+  display: inline-block;
+  margin-bottom: 5px;
+}
+/*#endregion*/
+/*#region Sidebar styles*/
+.today {
+  border: 1px solid rgba(151, 17, 241, 0.478);
+  color: var(--main-accent-color) !important;
+}
+.today.active {
+  color: white !important;
+}
+/* #endregion */
+/*#region Checklist plugin*/
+
+.checklist-plugin-main ul,
+.checklist-plugin-main ul strong {
+  font-size: 12px;
+  line-height: 1;
+}
+
+.tab-container .tab-nav {
+  justify-content: center;
+}
+
+/* #endregion */
+
+/*#region Calendar*/
+.svelte-q3wqg9 {
+  border-radius: 0px !important;
+}
+.today {
+  font-weight: bolder;
+  font-size: 15px !important;
+}
+
+/*#endregion*/
+/*#region Zero Links like tags*/
+a[data-href^="00"]:not(.block-language-dataview a),
+a[data-href^="_00"] {
+  background-color: var(--tag-background);
+  border: var(--tag-border-width) solid var(--tag-border-color);
+  border-radius: var(--tag-radius);
+  color: var(--tag-color);
+  font-size: var(--tag-size);
+  font-weight: var(--tag-weight);
+  text-decoration: var(--tag-decoration);
+  padding: var(--tag-padding-y) var(--tag-padding-x);
+}
+
+a[data-href^="_00"] {
+  text-indent: -42px;
+}
+
+a[data-href^="00"]:hover,
+a[data-href^="_00"]:hover {
+  background-color: var(--tag-background-hover) !important;
+  border: var(--tag-border-width) solid var(--tag-border-color-hover);
+  text-decoration: var(--tag-decoration-hover);
+  color: var(--tag-color) !important;
+}
+
+a[href^="#quote"] {
+  display: inline-block;
+  text-wrap: nowrap;
+  padding: 0;
+  width: 10px;
+  overflow: hidden;
+  margin-bottom: 0;
+  background-color: transparent;
+  padding-bottom: 5px;
+}
+
+a[href^="#quote"]::before {
+  display: inline;
+  content: "⁎";
+  font-size: 15px;
+  padding-right: 10px;
+  color: white;
+}
+/*#endregion */
+/*#region Tables*/
+.cm-html-embed table,
+.markdown-rendered table {
+  width: 100%;
+}
+
+.habits_table.cm-html-embed td:not(.habits_table.cm-html-embed td:first-child),
+.habits_table.markdown-rendered
+  td:not(.habits_table.markdown-rendered td:first-child),
+.habits_table.cm-html-embed th,
+.habits_table.markdown-rendered th {
+  --table-column-min-width: 10px;
+  max-width: 10px;
+  padding: 0;
+}
+
+.habits_table.cm-html-embed table,
+.habits_table.markdown-rendered table {
+  line-height: 1;
+}
+.habits_table.table-view-table > thead > tr,
+.habits_table.table-view-table > tbody > tr {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.habits_table.cm-html-embed tbody tr > td:first-child,
+.habits_table.markdown-rendered tbody tr > td:first-child {
+  width: 110px;
+}
+
+.habits_table .table-view-table > thead > tr > th {
+  line-height: 30px;
+}
+
+.table_notes {
+  --table-text-size: 12px !important;
+}
+.markdown-source-view.mod-cm6 .cm-table-widget .table-wrapper {
+  width: 100%;
+}
+
+.code_tables .markdown-rendered tbody tr > td:last-child:has(img) {
+  min-width: 200px;
+}
+.cm-html-embed.code_tables thead > tr > th, .markdown-rendered.code_tables thead > tr > th, .cm-html-embed.code_tables tbody > tr > td, .markdown-rendered.code_tables tbody > tr > td{
+  white-space: nowrap;
+}
+/*#endregion*/
+/*#region Tabs*/
+.tab-container {
+  max-width: none;
+}
+.tabs-container .tabs-nav {
+  justify-content: center;
+}
+/*#endregion*/
+/*#region Daily Note Buttons*/
+.habits_table a[aria-label*="-W"],
+.daily_note a[aria-label*="20"],
+.monthly_note div > p > a  {
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent) !important;
+  -webkit-app-region: no-drag;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-normal);
+  font-size: var(--font-ui-small);
+  border-radius: var(--button-radius);
+  border: 0;
+  padding: var(--size-4-1) var(--size-4-3);
+  height: var(--input-height);
+  font-weight: var(--input-font-weight);
+  cursor: var(--cursor);
+  font-family: inherit;
+  font-weight: 700;
+  outline: none;
+  user-select: none;
+  white-space: nowrap;
+  width: 120px;
+}
+.habits_table a[aria-label*="-W"]:hover,
+.daily_note a[aria-label*="20"]:hover,
+.monthly_note div > p > a:hover  {
+  background-color: var(--interactive-accent-hover);
+  box-shadow: var(--input-shadow-hover);
+  color: var(--text-on-accent) !important;
+}
+
+/*#endregion*/
+/*#region Theme Background*/
+
+/* .workspace-leaf-content,
+.horizontal-tab-content,
+.vertical-tab-content,
+.prompt,
+.prompt-input-container,
+.prompt-input,
+.modal,
+.community-item,
+.search-result-file-matches {
+  background-color: #282441 !important;
+  --background-primary: #282441 !important;
+}
+.vertical-tab-header,
+.modal-sidebar,
+li.svelte-sx5ktw.svelte-sx5ktw,
+.search.svelte-rdace4 {
+  background-color: #363158 !important;
+}
+
+.markdown-reading-view,
+.markdown-source-view {
+  --background-primary: unset !important;
+}
+.workspace-split.mod-root .view-content {
+  background-color: unset;
+}
+.modal-bg {
+  --background-modifier-cover: rgba(41, 44, 60, 0.6);
+}
+
+body.anp-card-layout .mod-vertical .workspace-tabs {
+  padding-left: var(--anp-card-layout-padding, 12px);
+} */
+/*#endregion*/
+/*#region Code*/
+.markdown-rendered blockquote {
+  background-color: transparent;
+}
+
+.markdown-rendered code {
+  --code-background: #292e36 !important;
+  border-radius: 0;
+  padding: unset !important;
+  line-height: 1;
+}
+/*#endregion*/
+/*#region Checklists*/
+ul > li.task-list-item[data-task="x"], ul > li.task-list-item[data-task="X"] {
+  text-decoration: none;
+}
+/*#endregion*/
+/*#region No Limits*/
+body .no-limits {
+  --file-line-width: 100%;
+}
+/*#endregion*/
+/*-----------Outside snippets from collection of snippets*/
+/*#region Equally spaced dataview columns*/
+/* .dv-equal-columns .dataview.table-view-table tr > * {
+  width: calc(100% / var(--dv-col-count));
+}
+.dv-equal-columns .dataview.table-view-table {
+  :has(> tr > :nth-child(2)) {
+    --dv-col-count: 2;
+  }
+  :has(> tr > :nth-child(3)) {
+    --dv-col-count: 3;
+  }
+  :has(> tr > :nth-child(4)) {
+    --dv-col-count: 4;
+  }
+  :has(> tr > :nth-child(5)) {
+    --dv-col-count: 5;
+  }
+  :has(> tr > :nth-child(6)) {
+    --dv-col-count: 6;
+  }
+} */
+/*#endregion*/
+/*#region Author Callouts*/
+
+.callout[data-callout="author"] {
+  display: flex;
+  flex-direction: column-reverse;
+  --callout-icon: user;
+  --callout-color: transparent;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+  border-left: solid;
+
+  --font-text-size: 14px;
+}
+
+.callout[data-callout="author"] > .callout-title {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 8px;
+  font-style: italic;
+}
+
+.callout[data-callout="author"] .callout-content p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.callout[data-callout="author"] .callout-content strong {
+  --font-text-size: 14px;
+}
+/*#endregion*/
+/*#endregion*/
+
+
+
+

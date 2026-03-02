@@ -1,0 +1,287 @@
+{
+  "main": {
+    "id": "e5dbea6838f1f728",
+    "type": "split",
+    "children": [
+      {
+        "id": "736a31a04ec7e15b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d3f83dc1b908679",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Front-end roadmap.canvas",
+                "viewState": {
+                  "x": 1841.738085610107,
+                  "y": 464.88752777891796,
+                  "zoom": -0.9752602169792298
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-layout-dashboard",
+              "title": "Front-end roadmap"
+            }
+          },
+          {
+            "id": "ad65036dffafc000",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Resources/ONGOING.base",
+                "viewName": "Working"
+              },
+              "pinned": true,
+              "icon": "lucide-table",
+              "title": "ONGOING"
+            }
+          },
+          {
+            "id": "b9d6cefa59c23f77",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Resources/LY Books.base",
+                "viewName": "All"
+              },
+              "pinned": true,
+              "icon": "lucide-layout-grid",
+              "title": "LY Books"
+            }
+          },
+          {
+            "id": "bea30f32f633992a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Meta/Templates/Daily note template.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Daily note template"
+            }
+          },
+          {
+            "id": "07b0b9a0e5f92756",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Library/Books/Темная Башня.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Темная Башня"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cbbc7a9468ca32a0",
+    "type": "split",
+    "children": [
+      {
+        "id": "167fa6a19ec5f696",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d64387d68d1b0982",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "087a0bc616b66767",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#todo  ",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 261
+  },
+  "right": {
+    "id": "5621d064a02a46b4",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb928c0af41335b9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8f6f36d49e1dc6e3",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          },
+          {
+            "id": "486cb63fa3848451",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "a4ff1e2d4c7739a4",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "planner-timeline"
+            }
+          },
+          {
+            "id": "3d174d9cd9d8040a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Resources/ONGOING.base",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for ONGOING"
+            }
+          },
+          {
+            "id": "1d93fef0c8aadc4e",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          },
+          {
+            "id": "80ca5aea41129bdf",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "pomodoro-timer:Toggle timer panel": false,
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "canvas:Create new canvas": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-day-planner:Open Timeline": false,
+      "obsidian-day-planner:Open Multi-Day View": false,
+      "periodic-notes:Open today": false
+    }
+  },
+  "active": "bea30f32f633992a",
+  "lastOpenFiles": [
+    "desktop.ini",
+    "Library/Books/Стрелок.md",
+    "Resources/ONGOING.base",
+    "Resources/LY Books.base",
+    "Meta/Attachments/Pasted image 20260302130750.png",
+    "Library/Books/Темная Башня.md",
+    "Library/Books/Пожиратели миров.md",
+    "Meta/Templater/New task.md",
+    "Projects/Planned.md",
+    "Front-end roadmap.canvas",
+    "Library/Books/Horus Rising.md",
+    "Meta/Templates/Daily note template.md",
+    "Resources/Inbox.md",
+    "Resources/LY Anime.base",
+    "Library/Anime/find me.md",
+    "Meta/Templater meta/For anime templater.md",
+    "Meta/Templater/Recipe.md",
+    "Meta/Templater/Series.md",
+    "Meta/Templater/Table.md",
+    "Meta/Templater/Zero link snippets.md",
+    "Meta/Templater/Daily log.md",
+    "Library/Books/Эта странная жизнь.md",
+    "Library/Movies/Venom (2018).md",
+    "Library/Movies/Transformers - Revenge of the Fallen.md",
+    "Library/Movies/Puss in Boots (2011).md",
+    "Library/Movies/Terminator 3 - Rise of the Machines.md",
+    "Library/Movies/Night at the Museum.md",
+    "Library/Movies/Inkheart.md",
+    "Library/Movies/Dune (2021).md",
+    "Library/Movies/Edge of Tomorrow (2014).md",
+    "Library/Movies/Dune - Part Two (2024).md",
+    "Meta/Attachments/Pasted image 20260302002144.png",
+    "Meta/Attachments/Pasted image 20260302001327.png",
+    "Meta/Attachments/Pasted image 20260301235532.png",
+    "Meta/Attachments/Pasted image 20260301235506.png",
+    "Meta/Attachments/Pasted image 20260301235436.png",
+    "Meta/Attachments/Pasted image 20260301235345.png",
+    "Meta/Attachments/Pasted image 20260301235016.png",
+    "Meta/Attachments/Pasted image 20260301234929.png",
+    "Meta/Attachments/Pasted image 20260301234541.png",
+    "harpoon-cache.json",
+    "Resources/LY Games.base",
+    "Resources/LY Movies.base",
+    "Bench press.canvas",
+    "Excalidraw"
+  ]
+}

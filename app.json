@@ -1,0 +1,39 @@
+{
+  "showInlineTitle": true,
+  "foldHeading": true,
+  "readableLineLength": true,
+  "propertiesInDocument": "visible",
+  "alwaysUpdateLinks": true,
+  "defaultViewMode": "source",
+  "showIndentGuide": true,
+  "livePreview": false,
+  "showLineNumber": true,
+  "tabSize": 2,
+  "trashOption": "local",
+  "promptDelete": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Resources",
+  "showUnsupportedFiles": true,
+  "attachmentFolderPath": "Meta/Attachments",
+  "strictLineBreaks": false,
+  "userIgnoreFilters": [
+    "04 - Archives/Trash/",
+    "06 - Daily Notes/"
+  ],
+  "spellcheck": true,
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "autoConvertHtml": true,
+  "useTab": true,
+  "smartIndentList": true,
+  "autoPairBrackets": true,
+  "vimMode": true,
+  "pdfExportSettings": {
+    "includeName": false,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "2",
+    "downscalePercent": 100
+  },
+  "deleteUnlinkedAttachments": "always"
+}

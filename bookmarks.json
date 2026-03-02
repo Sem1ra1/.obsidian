@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1729274471717,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "MOC"
+        },
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "Projects"
+        },
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "Areas"
+        },
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "Resources"
+        },
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "Archives"
+        },
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "Journal"
+        },
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "Library"
+        },
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "Test"
+        },
+        {
+          "type": "group",
+          "ctime": 1729274471717,
+          "items": [],
+          "title": "Meta"
+        }
+      ],
+      "title": "sortspec"
+    }
+  ]
+}

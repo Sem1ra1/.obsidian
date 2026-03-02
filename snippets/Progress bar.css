@@ -1,0 +1,28 @@
+.progress .block-language-dataview {
+  max-width: 300px !important;
+  margin-top: -100px;
+}
+
+.progress.markdown-preview-view progress, .progress.markdown-rendered progress, .progress.markdown-source-view.is-live-preview progress {
+  width: 100%;
+  height: 25px;
+
+  opacity: 0.5;
+  position: relative;
+  top: 31px;
+}
+
+.progress.markdown-preview-view .table-view-table > tbody > tr > td span{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  color: white;
+  z-index: -1;
+}
+
+.progress.table-view-table > thead > tr > th, .progress.markdown-preview-view .table-view-table > thead > tr > th {
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  position: relative;
+}

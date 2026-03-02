@@ -1,0 +1,20 @@
+{
+  "menuCommands": [],
+  "hideTitles": [
+    "Open linked view",
+    "Export to PDF...",
+    "Add file property",
+    "Find...",
+    "Replace...",
+    "Open in default app",
+    "Change icon",
+    "Custom sort:",
+    "Link with tab...",
+    "Reading view",
+    "Bookmark...",
+    "Reveal file in navigation",
+    "Move to new window",
+    "Open in new window",
+    "Copy Obsidian URL"
+  ]
+}

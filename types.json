@@ -1,0 +1,31 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "finished": "date",
+    "started": "date",
+    "series": "multitext",
+    "author": "multitext",
+    "year": "date",
+    "status": "text",
+    "volume": "number",
+    "timestamp": "number",
+    "series_part": "text",
+    "rate": "multitext",
+    "units": "text",
+    "actors": "multitext",
+    "excalidraw-plugin": "text",
+    "excalidraw-export-transparent": "checkbox",
+    "excalidraw-export-dark": "checkbox",
+    "excalidraw-export-padding": "number",
+    "excalidraw-export-pngscale": "number",
+    "excalidraw-export-embed-scene": "checkbox",
+    "zero_links": "multitext",
+    "links": "multitext",
+    "genres": "multitext",
+    "month": "text",
+    "source": "text",
+    "rewatched": "multitext"
+  }
+}
